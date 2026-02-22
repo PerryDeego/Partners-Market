@@ -1,0 +1,392 @@
+/* ============================
+   COMMISSIONS PAGE STYLES
+   ============================ */
+
+/* Empty State Styles */
+.empty-state {
+  text-align: center;
+  padding: var(--spacing-xl) var(--spacing-lg);
+  background: var(--color-surface);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow);
+  margin: var(--spacing-xl) 0;
+}
+
+.empty-state i {
+  font-size: 4rem;
+  color: var(--color-gray-light);
+  margin-bottom: var(--spacing-lg);
+}
+
+.empty-state h3 {
+  font-size: var(--fs-xl);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--spacing-md) 0;
+  font-weight: var(--fw-semibold);
+}
+
+.empty-state-message {
+  font-size: var(--fs-base);
+  color: var(--color-text-secondary);
+  margin: 0 0 var(--spacing-xl) 0;
+  line-height: 1.6;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.empty-state-actions {
+  margin-top: var(--spacing-xl);
+  display: flex;
+  justify-content: center;
+}
+
+.empty-state-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-lg);
+  font-size: var(--fs-base);
+  font-weight: var(--fw-medium);
+  text-decoration: none;
+  border-radius: var(--border-radius);
+  transition: all 0.2s ease;
+  min-width: 150px;
+  justify-content: center;
+}
+
+.empty-state-actions .btn-secondary {
+  background-color: var(--color-gray-light);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-gray);
+}
+
+.empty-state-actions .btn-secondary:hover {
+  background-color: var(--color-gray);
+  color: var(--color-white);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.empty-state-actions .btn i {
+  font-size: var(--fs-sm);
+}
+
+/* Page Header */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-surface);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+  border-bottom: var(--border-width-sm) solid var(--border-color);
+}
+
+.page-header .header-details {
+  flex: 1;
+}
+
+.page-header h1 {
+  margin: 0 0 var(--spacing-xs) 0;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--fs-lg);
+}
+
+.page-header p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: var(--fs-sm);
+}
+
+/* Commission Status Badges */
+.badge-paid {
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.35rem 0.65rem;
+  border-radius: 20px;
+  display: inline-block;
+  background: var(--color-chart-green);
+}
+
+.badge-pending {
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.35rem 0.65rem;
+  border-radius: 20px;
+  display: inline-block;
+  background: var(--color-chart-yellow);
+}
+
+.badge-cancelled {
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.35rem 0.65rem;
+  border-radius: 20px;
+  display: inline-block;
+  background: var(--color-error);
+}
+
+/* Commissions Management Container */
+.commissions-management {
+  background: var(--color-surface);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow);
+  margin-bottom: var(--spacing-xl);
+  overflow: hidden;
+}
+
+/* Commissions Filter Form */
+.commissions-filter {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: flex-end;
+  flex-wrap: wrap;
+  padding: var(--spacing-lg);
+}
+
+/* Search wrapper styling */
+.search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.search-wrapper input {
+  width: 100%;
+  padding-right: 45px; /* Make room for the button */
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.search-btn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  border: none;
+  background: var(--color-primary);
+  color: white;
+  padding: 0 12px;
+  border-top-right-radius: var(--border-radius);
+  border-bottom-right-radius: var(--border-radius);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.search-btn:hover {
+  background: var(--color-primary-dark);
+}
+
+/* Fix for button alignment */
+.commissions-filter .form-group:last-child {
+  display: flex;
+  align-items: center;
+  padding-top: 1.7rem; /* Adjust this value to match the label height + spacing */
+  flex: 0 0 auto; /* Don't let this form group grow */
+  min-width: auto; /* Override the min-width */
+}
+
+/* Commissions Table Styles */
+.commissions-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-family);
+}
+
+.commissions-table th,
+.commissions-table td {
+  font-size: var(--fs-sm);
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: var(--border-width-sm) solid var(--border-color);
+  background-color: var(--color-surface);
+}
+
+.commissions-table th {
+  background: var(--color-gray-light);
+  font-weight: var(--fw-bold);
+  color: var(--color-text-primary);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.commissions-table tbody tr {
+  border-bottom: var(--border-width-sm) solid var(--border-color);
+  transition: var(--transition-bg);
+}
+
+.commissions-table tbody tr:hover {
+  background-color: rgba(114, 211, 198, 0.1);
+}
+
+/* Chart Container */
+.chart-container {
+  background: var(--color-surface);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+  height: 400px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+  }
+  
+  .commissions-filter {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+  
+  .commissions-filter .form-group {
+    width: 100%;
+    min-width: unset;
+  }
+  
+  /* Update button alignment for mobile */
+  .commissions-filter .form-group:last-child {
+    padding-top: 0;
+    margin-top: var(--spacing-sm);
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  /* Responsive table */
+  .table-sm {
+    border: none;
+    box-shadow: none;
+  }
+  
+  .commissions-table,
+  .commissions-table thead,
+  .commissions-table tbody,
+  .commissions-table th,
+  .commissions-table td,
+  .commissions-table tr {
+    display: block;
+  }
+  
+  .commissions-table thead tr {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+  }
+  
+  .commissions-table tr {
+    border: var(--border-width-sm) solid var(--border-color);
+    border-radius: var(--border-radius);
+    margin-bottom: var(--spacing-md);
+    padding: var(--spacing-sm);
+    background: var(--color-surface);
+    box-shadow: var(--shadow);
+  }
+  
+  .commissions-table td {
+    border: none;
+    border-bottom: var(--border-width-sm) solid var(--border-color);
+    position: relative;
+    padding-left: 50%;
+    text-align: left;
+    white-space: normal;
+    word-wrap: break-word;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .commissions-table td:last-child {
+    border-bottom: none;
+  }
+  
+  .commissions-table td:before {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    width: 45%;
+    padding-right: 10px;
+    white-space: nowrap;
+    font-weight: var(--fw-bold);
+    text-align: left;
+    content: attr(data-label);
+  }
+  
+  /* Special handling for action buttons in mobile */
+  .commissions-table td.actions {
+    display: flex;
+    justify-content: center;
+    padding: var(--spacing-md) 0;
+    border-bottom: none;
+  }
+  
+  .commissions-table td.actions:before {
+    display: none;
+  }
+  
+  .btn-action {
+    margin: 0 var(--spacing-xs);
+  }
+  
+  /* Responsive empty state */
+  .empty-state {
+    padding: var(--spacing-lg) var(--spacing-md);
+    margin: var(--spacing-lg) 0;
+  }
+  
+  .empty-state i {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .empty-state h3 {
+    font-size: var(--fs-lg);
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  .empty-state-message {
+    font-size: var(--fs-sm);
+    margin-bottom: var(--spacing-lg);
+  }
+  
+  .empty-state-actions {
+    margin-top: var(--spacing-lg);
+  }
+  
+  .empty-state-actions .btn {
+    padding: var(--spacing-sm) var(--spacing-md);
+    font-size: var(--fs-sm);
+    min-width: 120px;
+  }
+}
+
+@media (max-width: 600px) {
+  .chart-container {
+    height: 300px;
+    padding: var(--spacing-md);
+  }
+  
+  /* Further adjustments for smaller screens */
+  .commissions-table td {
+    padding-left: 45%;
+  }
+  
+  .commissions-table td:before {
+    width: 40%;
+    left: 10px;
+  }
+}

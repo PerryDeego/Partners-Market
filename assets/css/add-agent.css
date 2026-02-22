@@ -1,0 +1,135 @@
+/* ==========================
+   Add Agent Specific Styles
+   ========================== */
+
+/* Add Agent Form Styles */
+.agent-form-container {
+  background: var(--color-surface);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: var(--spacing-xl);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.agent-form-container h2 {
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-primary);
+  border-bottom: var(--border-width-sm) solid var(--border-color);
+  padding-bottom: var(--spacing-sm);
+}
+
+.form-group {
+  margin-bottom: var(--spacing-lg);
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: var(--spacing-xs);
+  font-weight: var(--fw-medium);
+  color: var(--color-text-primary);
+}
+
+.form-control {
+  width: 100%;
+  padding: var(--spacing-md) var(--spacing-lg);
+  border: var(--border-width-sm) solid var(--color-gray-medium);
+  border-radius: var(--border-radius-sm);
+  font-family: var(--font-family);
+  font-size: var(--fs-md);
+  transition: var(--transition-default);
+}
+
+.form-control:focus {
+  border-color: var(--color-primary);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(44, 122, 90, 0.2);
+}
+
+/* Error and Success Messages */
+.error-list {
+  margin-bottom: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background: var(--color-error-bg);
+  border-radius: var(--border-radius);
+  color: var(--color-error-text);
+  border-left: 4px solid var(--color-error);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
+}
+
+.error-list i {
+  color: var(--color-error);
+  margin-top: var(--spacing-xs);
+}
+
+.error-list ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.error-list li {
+  margin-bottom: var(--spacing-xs);
+}
+
+.error-list li:last-child {
+  margin-bottom: 0;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-lg);
+  border-top: var(--border-width-sm) solid var(--border-color);
+}
+
+.btn-submit-agent {
+  background-color: var(--btn-bg);
+  color: var(--color-surface);
+  border: none;
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--border-radius);
+  font-weight: var(--fw-bold);
+  cursor: pointer;
+  transition: var(--transition-default);
+}
+
+.btn-submit-agent:hover {
+  background-color: var(--btn-bg-hover);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--border-radius);
+  font-weight: var(--fw-bold);
+  text-decoration: none;
+  transition: var(--transition-default);
+  background-color: var(--color-gray-light);
+  color: var(--color-text-primary);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-gray-medium);
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .agent-form-container {
+    padding: var(--spacing-lg);
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .btn-submit-agent,
+  .btn-secondary {
+    width: 100%;
+    margin-bottom: var(--spacing-sm);
+  }
+}

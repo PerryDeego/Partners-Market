@@ -1,0 +1,112 @@
+
+##--- Developed by D. Perry ---#
+
+
+#--- Project: Partners Market ---#
+
+# A partner‑facing website that integrates with the CRM to allow partners to:
+# Submit leads and orders
+# View product/catalog information
+# Track order/lead status
+# Display all partner categories (clothing stores, furniture stores, vehicless, electronics, etc.)
+# Show products or items for each category
+# Allow customers to contact the assigned agent for a product (e.g., via WhatsApp or another
+messaging tool)
+
+#--- Core Purpose ---#
+
+# To centralize partner operations, improve visibility, and connect customers directly with the right sales agent for faster conversions.
+
+#--- Partner Login Credentials ---#
+
+# Email   : contact@automaxdealers.com
+# Password: ChangeMe123!
+
+# Database Name: partners_market.sql **
+
+#--- Project: Partners Market ---#
+
+Dashboard
+  ├─ Overview Widgets (Stats, Notifications)
+  ├─ Recent Activity Feed
+  ├─ Quick Actions (Commission, Submit Lead, Submit Order)
+Categories
+  └─ Products by Category
+      └─ Product Details
+          └─ Contact Agent (WhatsApp, Messaging)
+Submit Lead
+Leads
+  ├─ Lead List (with filters/search)
+  ├─ Submit Lead
+  ├─ Track Lead (visual progress)
+  ├─ Edit Lead
+Orders
+  ├─ Order List (with filters/search)
+  ├─ Submit Order
+  ├─ Track Order (visual progress)
+               └─ Order Hisstory Log            
+  ├─ Edit Order
+Agents
+  ├─ Agent List (with filters/search)
+  ├─ Add Agent
+  ├─ Edit Agent
+  ├─ Delete Agent
+Products
+  ├─ Manage Category (Using dropdown modals)
+    ├─ Category List (with filters/search)
+    ├─ Add Category
+  ├─ Product List (with filters/search)
+  ├─ Add Product
+  ├─ Edit Product
+  ├─ Delete Product
+Profile
+  ├─ User Profile & Settings
+  └─ Logout
+Support & Feedback (new section or modal)
+
+
+# Summary:  
+
+Project – Partner-Facing Website Integration Project
+
+Recently, I led the development of a partner-facing web application called Partners-Marketing, designed to seamlessly integrate with our parent company’s CRM system. This platform serves as a critical tool for our business partners across various industries, enabling them to efficiently generate, track, and manage sales activities on a global scale.
+
+Technical Stack:
+
+Frontend: HTML, CSS, JavaScript
+Backend: PHP
+Integration: Custom APIs with the parent company’s CRM system
+Core CRM Capabilities Supported:
+
+Tracking agent performance, commissions, and overall sales metrics
+Collecting and organizing sales data from agents and partners
+Aggregating sales information to generate detailed reports for partner management
+Providing insightful sales trends and analytics to inform marketing strategies
+Generating customizable dashboards and reports for management oversight
+Partner-Facing Website Features: The platform empowers partners with a comprehensive suite of tools, including:
+
+Submission and management of leads and orders
+Access to detailed product catalogs organized by partner categories (e.g., clothing, furniture, vehicles)
+Real-time tracking of order and lead statuses with visual progress indicators
+Direct communication channels for customers to contact assigned sales agents via WhatsApp or other messaging tools
+Project Structure Overview:
+
+Dashboard: Overview widgets, notifications, recent activity feed, and quick action buttons for commissions, lead submissions, and orders
+Categories & Products: Browsing categorized products with detailed product views and agent contact options
+Leads & Orders: Comprehensive lists with filtering, search capabilities, submission forms, progress tracking, and editable details
+Agent Management: Full CRUD operations (Create, Read, Update, Delete) for managing sales agents
+Product Management: Category and product administration with dropdown modals for seamless updates
+User Profile & Support: Profile settings and a support/feedback section for user assistance
+Key Functional Components:
+
+update_priority.php: Enables real-time updating of order priorities with immediate frontend feedback
+get_order_logs.php: Retrieves chronological logs of order status changes, allowing users to review detailed histories
+User Interface (UI) Design Principles:
+
+Intuitive and Visually Appealing: Designed an easy-to-navigate UI focused on partner usability to quickly access critical information.
+Dashboard Overview: Summarizes open orders, pending leads, and urgent notifications, providing partners with a snapshot of their current activities.
+Clear Navigation: Dedicated pages for orders and leads with robust filtering and search functionality to streamline data access.
+Order & Lead Tracking: Utilized tables with clear columns for IDs, descriptions, status (with color-coded labels), timestamps, and action buttons for detailed views.
+Visual Progress Indicators: Implemented progress bars and timelines to represent the stages of leads and orders, enhancing clarity on process status.
+Responsive Design: Ensured the interface adapts fluidly to desktops, tablets, and mobile devices, supporting partners on any platform.
+Impact: This project improved the operational efficiency of partners by providing a centralized, transparent platform for sales tracking and communication. It enhanced data-driven decision-making through detailed reporting and analytics, ultimately supporting the parent company’s global sales growth and partner collaboration.

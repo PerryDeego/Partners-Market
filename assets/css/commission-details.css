@@ -1,0 +1,395 @@
+/* ============================
+   COMMISSION DETAILS PAGE STYLES
+   ============================ */
+
+/* Page Header */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--color-surface);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+    border-bottom: var(--border-width-sm) solid var(--border-color);
+}
+
+.page-header .header-details {
+    flex: 1;
+}
+
+.page-header h1 {
+    margin: 0 0 var(--spacing-xs) 0;
+    color: var(--color-primary);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: var(--fs-lg);
+}
+
+.page-header p {
+    margin: 0;
+    color: var(--color-text-secondary);
+    font-size: var(--fs-sm);
+}
+
+.page-header .header-actions {
+    margin-left: var(--spacing-lg);
+}
+
+/* Commission Summary Card */
+.commission-summary-card {
+    background: var(--color-surface);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    margin-bottom: var(--spacing-xl);
+    overflow: hidden;
+}
+
+.commission-summary-card .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-lg);
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    color: white;
+}
+
+.commission-summary-card .card-header h2 {
+    margin: 0;
+    font-size: var(--fs-lg);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.commission-summary-card .card-body {
+    padding: var(--spacing-lg);
+}
+
+.commission-summary-card .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.commission-summary-card .summary-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.commission-summary-card .summary-label {
+    font-size: var(--fs-sm);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.commission-summary-card .summary-value {
+    font-size: var(--fs-md);
+    font-weight: var(--fw-bold);
+    color: var(--color-text-primary);
+}
+
+.commission-summary-card .summary-value.highlight {
+    color: var(--color-primary);
+    font-size: var(--fs-lg);
+}
+
+/* Status Badge */
+.status-badge {
+    display: inline-block;
+    padding: 0.35rem 0.65rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: white;
+}
+
+.status-pending {
+    background-color: var(--color-chart-yellow);
+}
+
+.status-paid {
+    background-color: var(--color-chart-green);
+}
+
+.status-cancelled {
+    background-color: var(--color-error);
+}
+
+/* Status Update Section */
+.status-update-section {
+    background: var(--color-surface);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+.status-update-section h2 {
+    margin: 0 0 var(--spacing-lg) 0;
+    font-size: var(--fs-lg);
+    color: var(--color-text-primary);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.status-update-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.status-update-form .form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.status-update-form label {
+    font-weight: var(--fw-medium);
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-xs);
+    font-size: var(--fs-sm);
+}
+
+.status-update-form textarea {
+    width: 100%;
+    padding: var(--spacing-md);
+    font-size: var(--fs-md);
+    border: var(--border-width-sm) solid var(--border-color);
+    border-radius: var(--border-radius);
+    background-color: var(--color-surface);
+    font-family: var(--font-family);
+    color: var(--color-text-primary);
+    transition: var(--transition-border), var(--transition-shadow);
+    resize: vertical;
+}
+
+.status-update-form textarea:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(44, 122, 90, 0.1);
+}
+
+.form-actions {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+/* Info Tabs Section */
+.info-tabs-section {
+    background: var(--color-surface);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.tabs-header {
+    display: flex;
+    background: var(--color-gray-light);
+    border-bottom: var(--border-width-sm) solid var(--border-color);
+}
+
+.tab-btn {
+    flex: 1;
+    padding: var(--spacing-md);
+    background: none;
+    border: none;
+    font-size: var(--fs-md);
+    font-weight: var(--fw-medium);
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    transition: var(--transition-bg), var(--transition-color);
+    border-bottom: 3px solid transparent;
+}
+
+.tab-btn:hover {
+    background-color: rgba(44, 122, 90, 0.1);
+}
+
+.tab-btn.active {
+    color: var(--color-primary);
+    border-bottom-color: var(--color-primary);
+}
+
+.tabs-content {
+    padding: var(--spacing-lg);
+}
+
+.tab-pane {
+    display: none;
+}
+
+.tab-pane.active {
+    display: block;
+}
+
+.info-card {
+    background: var(--color-gray-light);
+    border-radius: var(--border-radius);
+    padding: var(--spacing-lg);
+}
+
+.info-card h3 {
+    margin: 0 0 var(--spacing-lg) 0;
+    font-size: var(--fs-lg);
+    color: var(--color-text-primary);
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-label {
+    font-size: var(--fs-sm);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-xs);
+}
+
+.info-value {
+    font-size: var(--fs-md);
+    font-weight: var(--fw-medium);
+    color: var(--color-text-primary);
+}
+
+/* History Timeline */
+.history-timeline {
+    position: relative;
+    margin-top: var(--spacing-lg);
+}
+
+.timeline-item {
+    display: flex;
+    margin-bottom: var(--spacing-lg);
+    position: relative;
+}
+
+.timeline-item:not(:last-child)::before {
+    content: '';
+    position: absolute;
+    left: 10px;
+    top: 30px;
+    width: 2px;
+    height: calc(100% + var(--spacing-lg));
+    background-color: var(--border-color);
+}
+
+.timeline-date {
+    min-width: 150px;
+    font-size: var(--fs-sm);
+    color: var(--color-text-secondary);
+    padding-right: var(--spacing-lg);
+}
+
+.timeline-content {
+    flex: 1;
+    background: white;
+    padding: var(--spacing-md);
+    border-radius: var(--border-radius);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.timeline-status {
+    font-weight: var(--fw-medium);
+    margin-bottom: var(--spacing-xs);
+}
+
+.timeline-notes {
+    font-size: var(--fs-sm);
+    color: var(--color-text-secondary);
+    margin-top: var(--spacing-xs);
+}
+
+.timeline-message {
+    font-weight: var(--fw-medium);
+    margin-bottom: var(--spacing-xs);
+}
+
+.timeline-user {
+    font-size: var(--fs-sm);
+    color: var(--color-text-secondary);
+    margin-top: var(--spacing-xs);
+}
+
+/* Empty Message */
+.empty-message {
+    text-align: center;
+    padding: var(--spacing-xl);
+    color: var(--color-text-secondary);
+    font-style: italic;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-md);
+    }
+    
+    .page-header .header-actions {
+        margin-left: 0;
+        margin-top: var(--spacing-md);
+        width: 100%;
+    }
+    
+    .commission-summary-card .card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: var(--spacing-md);
+    }
+    
+    .tabs-header {
+        flex-wrap: wrap;
+    }
+    
+    .tab-btn {
+        flex: 1 1 50%;
+        min-width: 150px;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .timeline-item {
+        flex-direction: column;
+    }
+    
+    .timeline-date {
+        min-width: auto;
+        padding-right: 0;
+        margin-bottom: var(--spacing-sm);
+    }
+    
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .commission-summary-card .summary-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .tab-btn {
+        flex: 1 1 100%;
+    }
+}

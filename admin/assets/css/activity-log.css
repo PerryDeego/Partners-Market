@@ -1,0 +1,304 @@
+/* ==========================
+   Activity Log Styles
+   ========================== */
+
+/* Activity Log Table Enhancements */
+.activity-log-container {
+    margin-top: 20px;
+}
+
+.activity-badge {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 0.25rem;
+    text-transform: uppercase;
+}
+
+/* User Type Badges */
+.badge-admin {
+    background-color: rgba(78, 115, 223, 0.1);
+    color: var(--primary-color);
+}
+
+.badge-partner {
+    background-color: rgba(28, 200, 138, 0.1);
+    color: var(--success-color);
+}
+
+/* Activity Type Specific Badges */
+.activity-login {
+    background-color: rgba(28, 200, 138, 0.1);
+    color: var(--success-color);
+}
+
+.activity-logout {
+    background-color: rgba(108, 117, 125, 0.1);
+    color: var(--secondary-color);
+}
+
+.activity-create {
+    background-color: rgba(0, 123, 255, 0.1);
+    color: #007bff;
+}
+
+.activity-update {
+    background-color: rgba(255, 193, 7, 0.1);
+    color: var(--warning-color);
+}
+
+.activity-delete {
+    background-color: rgba(220, 53, 69, 0.1);
+    color: var(--danger-color);
+}
+
+/* Enhanced Activity Table */
+.activity-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.activity-table th,
+.activity-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eaecf4;
+}
+
+.activity-table th {
+    background: var(--color-gray-light);
+    font-weight: var(--fw-bold);
+    color: var(--color-text-primary);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.activity-table tbody tr:hover {
+    background-color: rgba(114, 211, 198, 0.1);
+}
+
+/* Activity Details Cell */
+.activity-details {
+    max-width: 300px;
+    word-wrap: break-word;
+}
+
+/* Date and Time Formatting */
+.activity-time {
+    font-size: 0.85rem;
+    color: var(--secondary-color);
+    white-space: nowrap;
+}
+
+/* IP Address Styling */
+.ip-address {
+    font-family: monospace;
+    background-color: rgba(108, 117, 125, 0.1);
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.2rem;
+    font-size: 0.8rem;
+}
+
+/* Filter Section Enhancements */
+.activity-filters {
+    background: var(--color-surface);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.filter-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.filter-row:last-child {
+    margin-bottom: 0;
+}
+
+.filter-actions {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: flex-end;
+}
+
+/* Activity Summary Stats */
+.activity-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.stat-card {
+    background: var(--color-surface);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: 1rem;
+    text-align: center;
+    transition: var(--transition);
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-lg);
+}
+
+.stat-number {
+    font-size: 1.5rem;
+    font-weight: var(--font-weight-bold);
+    color: var(--primary-color);
+    margin-bottom: 0.25rem;
+}
+
+.stat-label {
+    font-size: 0.875rem;
+    color: var(--secondary-color);
+}
+
+/* Empty State Styling */
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    background: var(--color-surface);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+}
+
+.empty-state i {
+    font-size: 3rem;
+    color: var(--color-gray-light);
+    margin-bottom: 1rem;
+}
+
+.empty-state h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: var(--color-text-primary);
+}
+
+.empty-state p {
+    color: var(--color-text-secondary);
+}
+
+/* Export Button Styling */
+.export-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: auto;
+}
+
+/* Activity Timeline View (Alternative) */
+.activity-timeline {
+    position: relative;
+    margin: 2rem 0;
+}
+
+.activity-timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 30px;
+    height: 100%;
+    width: 2px;
+    background: var(--border-color);
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 70px;
+    margin-bottom: 1.5rem;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: 24px;
+    top: 5px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--primary-color);
+}
+
+.timeline-item.admin::before {
+    background: var(--primary-color);
+}
+
+.timeline-item.partner::before {
+    background: var(--success-color);
+}
+
+.timeline-content {
+    background: var(--color-surface);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: 1rem;
+}
+
+.timeline-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.timeline-title {
+    font-weight: var(--font-weight-semibold);
+}
+
+.timeline-time {
+    font-size: 0.85rem;
+    color: var(--secondary-color);
+}
+
+.timeline-details {
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .filter-row {
+        flex-direction: column;
+    }
+    
+    .activity-stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .activity-table {
+        display: block;
+        overflow-x: auto;
+    }
+    
+    .timeline-item {
+        padding-left: 50px;
+    }
+    
+    .timeline-item::before {
+        left: 20px;
+    }
+    
+    .activity-timeline::before {
+        left: 25px;
+    }
+}
+
+@media (max-width: 576px) {
+    .filter-actions {
+        flex-direction: column;
+    }
+    
+    .filter-actions .btn {
+        width: 100%;
+    }
+    
+    .activity-details {
+        max-width: 200px;
+    }
+}

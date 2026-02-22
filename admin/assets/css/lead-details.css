@@ -1,0 +1,534 @@
+/* ==========================
+   Lead Status Page Styles
+   ========================== */
+
+/* Page Header - Using admin styles with lead-specific adjustments */
+.page-header {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
+}
+
+.page-header h1 {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--dark-color);
+  margin-bottom: var(--spacing-sm);
+}
+
+.page-header p {
+  color: var(--secondary-color);
+  font-size: var(--font-size-lg);
+}
+
+/* Status Tracker */
+.status-tracker {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  margin: var(--spacing-xl) 0;
+  padding: 0 var(--spacing-md);
+}
+
+.status-tracker::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 10%;
+  right: 10%;
+  height: 4px;
+  background-color: var(--light-color);
+  z-index: 0;
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  flex: 1;
+  text-align: center;
+  z-index: 1;
+}
+
+.circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--light-color);
+  margin-bottom: var(--spacing-md);
+  transition: var(--transition-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step.completed .circle {
+  background-color: var(--success-color);
+}
+
+.step.completed .circle::after {
+  content: '\f00c';
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+  color: white;
+  font-size: var(--font-size-base);
+}
+
+.step.active .circle {
+  background-color: var(--primary-color);
+  box-shadow: 0 0 0 4px rgba(114, 211, 198, 0.3);
+}
+
+.label {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  color: var(--secondary-color);
+  transition: var(--transition-color);
+}
+
+.step.completed .label,
+.step.active .label {
+  color: var(--dark-color);
+  font-weight: var(--font-weight-bold);
+}
+
+/* Lead Summary - Using admin card styles */
+.lead-summary {
+  background-color: var(--surface-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-xl);
+}
+
+.lead-info {
+  flex: 1;
+}
+
+.lead-reference {
+  display: flex;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.lead-reference h2 {
+  margin: 0;
+  font-size: var(--font-size-2xl);
+  color: var(--dark-color);
+  margin-right: var(--spacing-md);
+}
+
+.status-badge {
+  display: inline-block;
+}
+
+.product-info h3 {
+  margin: 0 0 var(--spacing-sm) 0;
+  font-size: var(--font-size-lg);
+  color: var(--dark-color);
+}
+
+.product-info p {
+  margin: calc(var(--spacing-xs) / 2) 0;
+  color: var(--secondary-color);
+}
+
+.created-date {
+  display: flex;
+  align-items: center;
+}
+
+.created-date i {
+  margin-right: var(--spacing-sm);
+}
+
+/* Details Section - Using admin grid system */
+.details-section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-xl);
+}
+
+/* Cards - Using admin card styles */
+.lead-details,
+.lead-actions,
+.messages-section {
+  background-color: var(--surface-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: var(--spacing-lg);
+}
+
+.lead-details h2,
+.lead-actions h2,
+.messages-section h2 {
+  margin-top: 0;
+  margin-bottom: var(--spacing-lg);
+  font-size: var(--font-size-lg);
+  color: var(--dark-color);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.lead-details h2 i,
+.lead-actions h2 i,
+.messages-section h2 i {
+  color: var(--primary-color);
+}
+
+/* Info Grid - Using admin form styles */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-md);
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+}
+
+.info-label {
+  font-weight: var(--font-weight-bold);
+  color: var(--secondary-color);
+  min-width: 100px;
+}
+
+.info-value {
+  color: var(--dark-color);
+}
+
+/* Lead Actions - Using admin button styles */
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Buttons - Using admin button styles */
+.btn-primary,
+.btn-secondary,
+.btn-back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-radius: var(--border-radius);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: none;
+  transition: var(--transition);
+  font-family: var(--font-family);
+  cursor: pointer;
+  border: none;
+  font-size: var(--font-size-base);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: var(--hover-shadow);
+}
+
+.btn-secondary {
+  background-color: var(--info-color);
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #2c9faf;
+  transform: translateY(-2px);
+  box-shadow: var(--hover-shadow);
+}
+
+.btn-back {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+.btn-back:hover {
+  background-color: #6b6d7d;
+  transform: translateY(-2px);
+  box-shadow: var(--hover-shadow);
+}
+
+/* Messages Section */
+.message-list {
+  margin-top: var(--spacing-md);
+}
+
+.message-card {
+  background-color: var(--light-color);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-sm);
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+}
+
+.message-header strong {
+  color: var(--dark-color);
+}
+
+.channel-label {
+  background-color: var(--info-color);
+  color: white;
+  padding: 0.2rem 0.5rem;
+  border-radius: var(--border-radius-sm);
+  font-size: var(--font-size-sm);
+}
+
+.message-header time {
+  color: var(--secondary-color);
+  font-size: var(--font-size-sm);
+}
+
+.message-text {
+  margin: 0;
+  color: var(--dark-color);
+  line-height: 1.5;
+}
+
+/* Empty State - Using admin empty state styles */
+.empty-state {
+  text-align: center;
+  padding: var(--spacing-xl);
+  background-color: var(--surface-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+}
+
+.empty-state i {
+  font-size: 2.5rem;
+  color: var(--secondary-color);
+  margin-bottom: var(--spacing-md);
+}
+
+.empty-state p {
+  color: var(--secondary-color);
+  margin: 0;
+}
+
+/* Modal Styles - Using admin modal styles with lead-specific adjustments */
+.modal {
+  position: fixed;
+  z-index: 2000;
+  left: 50%;
+  top: 10%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  max-height: 90%;
+  overflow: auto;
+  background-color: transparent;
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--transition-opacity), var(--transition-visibility);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: var(--spacing-md);
+  box-sizing: border-box;
+}
+
+.modal[aria-hidden="false"] {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-content {
+  background-color: var(--surface-color);
+  padding: var(--spacing-xl);
+  max-width: 100%;
+  border-radius: var(--border-radius-lg);
+  position: relative;
+  transform: translateY(-10px);
+  transition: var(--transition-transform);
+  box-sizing: border-box;
+  width: 100%;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal[aria-hidden="false"] .modal-content {
+  transform: translateY(0);
+}
+
+.modal-content h2 {
+  margin-top: 0;
+  margin-bottom: var(--spacing-lg);
+  font-size: var(--font-size-lg);
+  color: var(--dark-color);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.modal-content h2 i {
+  color: var(--primary-color);
+}
+
+.close-button {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  color: var(--danger-color);
+  transition: var(--transition-color);
+  z-index: 10;
+}
+
+.close-button:hover,
+.close-button:focus {
+  color: #c0392b;
+  outline: none;
+}
+
+/* Status Badge Styles - Using admin status badge styles */
+.status-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.75rem;
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+}
+
+.badge-new {
+  background-color: rgba(54, 185, 204, 0.1);
+  color: var(--info-color);
+}
+
+.badge-in-progress {
+  background-color: rgba(246, 194, 62, 0.1);
+  color: var(--warning-color);
+}
+
+.badge-closed-won {
+  background-color: rgba(28, 200, 138, 0.1);
+  color: var(--success-color);
+}
+
+.badge-closed-lost {
+  background-color: rgba(231, 74, 59, 0.1);
+  color: var(--danger-color);
+}
+
+.badge-default {
+  background-color: rgba(133, 135, 150, 0.1);
+  color: var(--secondary-color);
+}
+
+/* Responsive Design - Using admin responsive breakpoints */
+@media (max-width: 992px) {
+  .details-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .lead-summary {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .lead-reference {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .lead-reference h2 {
+    margin-right: 0;
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  .status-tracker {
+    padding: 0 var(--spacing-sm);
+  }
+  
+  .status-tracker::before {
+    left: 5%;
+    right: 5%;
+  }
+  
+  .label {
+    font-size: var(--font-size-sm);
+  }
+  
+  .modal {
+    top: 5%;
+    padding: var(--spacing-sm);
+  }
+  
+  .modal-content {
+    padding: var(--spacing-lg);
+  }
+}
+
+@media (max-width: 576px) {
+  .page-header h1 {
+    font-size: var(--font-size-xl);
+  }
+  
+  .lead-summary {
+    padding: var(--spacing-md);
+  }
+  
+  .lead-reference h2 {
+    font-size: var(--font-size-lg);
+  }
+  
+  .circle {
+    width: 30px;
+    height: 30px;
+  }
+  
+  .step.completed .circle::after {
+    font-size: var(--font-size-sm);
+  }
+  
+  .lead-details,
+  .lead-actions,
+  .messages-section {
+    padding: var(--spacing-md);
+  }
+  
+  .info-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .info-label {
+    min-width: auto;
+    margin-bottom: calc(var(--spacing-xs) / 2);
+  }
+  
+  .modal-content {
+    padding: var(--spacing-md);
+  }
+  
+  .modal-content h2 {
+    font-size: var(--font-size-lg);
+  }
+}

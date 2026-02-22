@@ -1,0 +1,135 @@
+
+##--- Developed by D. Perry ---#
+
+
+#--- Project: Partners Market Admin Area ---#
+
+#--- Partner Login Credentials ---#
+
+# Email   : superadmin@partnersmarket.com
+# Password: ChangeMe123!
+
+# Database Name: partners_market **
+
+
+------------------------------------------------------------
+------------------------------------------------------------
+Dashboard
+  ├─ Overview Widgets (Stats, Notifications)
+  ├─ Recent Activity Feed
+  ├─ Quick Actions (Submit Lead, Submit Order)
+Categories
+  └─ Products by Category
+      └─ Product Details
+          └─ Contact Agent (WhatsApp, Messaging)
+Submit Lead
+Leads
+  ├─ Lead List (with filters/search)
+  ├─ Submit Lead
+  ├─ Track Lead (visual progress)
+  ├─ Edit Lead
+Orders
+  ├─ Order List (with filters/search)
+  ├─ Submit Order
+  ├─ Track Order (visual progress)
+               └─ Order Hisstory Log            
+  ├─ Edit Order
+Agents
+  ├─ Agent List (with filters/search)
+  ├─ Add Agent
+  ├─ Edit Agent
+  ├─ Delete Agent
+Products
+  ├─ Manage Category (Using dropdown modals)
+    ├─ Category List (with filters/search)
+    ├─ Add Category
+    ├─ Edit Category
+    ├─ Delete Category
+  ├─ Product List (with filters/search)
+  ├─ Add Product
+  ├─ Edit Product
+  ├─ Delete Product
+Profile
+  ├─ User Profile & Settings
+  └─ Logout
+Support & Feedback (new section or modal)
+
+
+------------------------------------------------------------
+------------------------------------------------------------
+# --- Admin Area
+admin/
+├── index.php                           # Admin dashboard
+├── login.php                           # Admin login page
+├── logout.php                          # Admin logout
+├── forgot-password.php                 # Forgot password
+├── reset-password.php                  # Reset password
+├── profile.php                        # Admin profile
+├── assets/
+│   ├── css/
+│   │   ├── admin-style.css            # Admin CSS styles
+│   │   └── login.css                  # Admin login CSS
+│   └── js/
+│       └── admin-script.js            # Admin JavaScript
+├── includes/
+│   ├── header.php                     # Admin header
+│   ├── footer.php                     # Admin footer
+│   ├── sidebar.php                    # Admin sidebar navigation
+│   ├── auth.php                       # Authentication check
+│   ├── db_connection.php              # Database connection
+│   ├── functions.php                  # Common functions
+│   └── role-check.php                 # Role permission check
+├── partners/
+│   ├── index.php                      # Partners list
+│   ├── add.php                        # Add partner
+├── agents/
+│   ├── index.php                      # Agents list
+│   ├── add.php                        # Add agent
+├── users/
+│   ├── index.php                      # Admin users list
+│   ├── add.php                        # Add admin user
+├── roles/
+│   ├── index.php                      # Roles list (inlcude toggle to disable roles)
+│   ├── add.php                        # Add role
+├── settings/
+│   ├── index.php                      # System settings
+│   └── general.php                    # General settings
+├── reports/
+│   ├── index.php                      # Reports dashboard
+│   ├── partners.php                   # Partners report
+│   ├── agents.php                     # Agents report
+│   ├── leads.php                      # Leads report
+│   └── orders.php                     # Orders report
+└── activity/
+    └── index.php                      # Activity log
+
+
+# Summary:  
+
+This implementation provides a comprehensive admin panel for the Partners Market system with the following features:
+
+Role-Based Access Control:
+Super Admin: Full access to all features
+Admin: Can manage platform settings and users (except other super admins)
+Partner: Limited to partner-facing features
+Agent: Limited to lead handling and communication
+Admin Dashboard:
+Overview statistics for partners, agents, leads, and orders
+Recent activity log
+Quick actions for common tasks
+User Management:
+Partners management (view, add, edit, delete)
+Agents management (view, add, edit, delete)
+Admin users management (super admin only)
+System Management:
+Roles and permissions management
+System settings configuration
+Activity log monitoring
+Security Features:
+CSRF protection
+Secure password hashing
+Session management
+Activity logging
+Input validation and sanitization
+
+

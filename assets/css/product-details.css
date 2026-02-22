@@ -1,0 +1,128 @@
+/* ==========================
+   Product Details Styles
+   ========================== */
+.product-details-container {
+  background: var(--color-surface);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: var(--spacing-xl);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.product-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+  padding-bottom: var(--spacing-md);
+  border-bottom: var(--border-width-sm) solid var(--border-color);
+}
+
+.product-header h2 {
+  margin: 0;
+  color: var(--color-primary);
+}
+
+.product-actions {
+  display: flex;
+}
+
+.product-info {
+  display: flex;
+  gap: var(--spacing-xl);
+}
+
+.product-image {
+  flex: 0 0 300px;
+}
+
+.product-image img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--border-radius);
+  border: var(--border-width-sm) solid var(--border-color);
+  object-fit: cover;
+}
+
+.no-image {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 250px;
+  background-color: var(--color-gray-light);
+  border-radius: var(--border-radius);
+  border: var(--border-width-sm) dashed var(--color-gray-medium);
+  color: var(--color-text-secondary);
+}
+
+.no-image i {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.no-image p {
+  margin: 0;
+  font-weight: var(--fw-medium);
+}
+
+.product-details {
+  flex: 1;
+}
+
+.detail-row {
+  display: flex;
+  margin-bottom: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  border-bottom: var(--border-width-sm) solid var(--color-gray-light);
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row.description {
+  flex-direction: column;
+}
+
+.detail-label {
+  flex: 0 0 150px;
+  font-weight: var(--fw-bold);
+  color: var(--color-text-secondary);
+}
+
+.detail-value {
+  flex: 1;
+  color: var(--color-text-primary);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .product-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .product-actions {
+    margin-top: var(--spacing-md);
+  }
+  
+  .product-info {
+    flex-direction: column;
+  }
+  
+  .product-image {
+    flex: 0 0 auto;
+    margin-bottom: var(--spacing-lg);
+  }
+  
+  .detail-row {
+    flex-direction: column;
+  }
+  
+  .detail-label {
+    margin-bottom: var(--spacing-xs);
+  }
+}

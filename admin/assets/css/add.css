@@ -1,0 +1,637 @@
+/* assets/css/add-forms.css */
+
+/* ================================
+   ADD FORMS STYLES
+   ================================ */
+
+/* Add Form Container */
+.add-form-container {
+    background-color: var(--surface-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+    transition: var(--transition-shadow);
+}
+
+.add-form-container:hover {
+    box-shadow: var(--shadow-lg);
+}
+
+/* Add Form Groups */
+.add-form-group {
+    margin-bottom: var(--spacing-lg);
+}
+
+.add-form-group label {
+    display: block;
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--spacing-sm);
+    color: var(--dark-color);
+}
+
+/* Add Form Controls */
+.add-form-control {
+    display: block;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: var(--font-size-base);
+    line-height: 1.5;
+    color: var(--text-color);
+    background-color: var(--light-color);
+    background-clip: padding-box;
+    border: var(--border-width-sm) solid var(--border-color);
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+}
+
+.add-form-control:focus {
+    color: var(--text-color);
+    background-color: var(--surface-color);
+    border-color: var(--primary-color);
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+}
+
+.add-form-control::placeholder {
+    color: var(--secondary-color);
+    opacity: 0.6;
+}
+
+/* Select Form Control */
+select.add-form-control {
+    cursor: pointer;
+    padding-right: 2.5rem;
+    appearance: none;
+}
+
+/* Custom dropdown arrow using CSS */
+select.add-form-control {
+    background-image: linear-gradient(45deg, transparent 50%, var(--border-color) 50%),
+                      linear-gradient(135deg, var(--border-color) 50%, transparent 50%),
+                      linear-gradient(to right, var(--surface-color), var(--surface-color));
+    background-position: calc(100% - 20px) calc(1em + 2px),
+                          calc(100% - 15px) calc(1em + 2px),
+                          calc(100% - 2.5rem) 0;
+    background-size: 5px 5px,
+                      5px 5px,
+                      1px 2.5rem;
+    background-repeat: no-repeat;
+}
+
+select.add-form-control:focus {
+    background-image: linear-gradient(45deg, transparent 50%, var(--primary-color) 50%),
+                      linear-gradient(135deg, var(--primary-color) 50%, transparent 50%),
+                      linear-gradient(to right, var(--surface-color), var(--surface-color));
+    background-position: calc(100% - 20px) calc(1em + 2px),
+                          calc(100% - 15px) calc(1em + 2px),
+                          calc(100% - 2.5rem) 0;
+    background-size: 5px 5px,
+                      5px 5px,
+                      1px 2.5rem;
+    background-repeat: no-repeat;
+}
+
+/* Textarea Form Control */
+textarea.add-form-control {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Checkbox and Radio */
+.add-form-check {
+    display: block;
+    min-height: 1.5rem;
+    padding-left: 1.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.add-form-check-input {
+    position: absolute;
+    margin-top: 0.3rem;
+    margin-left: -1.75rem;
+}
+
+.add-form-check-label {
+    margin-bottom: 0;
+    cursor: pointer;
+}
+
+/* Add Form Actions */
+.add-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-xl);
+    padding-top: var(--spacing-lg);
+    border-top: var(--border-width-sm) solid var(--border-color);
+}
+
+/* Add Form Sections */
+.add-form-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.add-form-section-title {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--dark-color);
+    margin-bottom: var(--spacing-lg);
+    padding-bottom: var(--spacing-sm);
+    border-bottom: var(--border-width-sm) solid var(--border-color);
+}
+
+/* Add Form Grid */
+.add-form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+/* Add Form Row */
+.add-form-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -5px;
+    margin-left: -5px;
+}
+
+.add-form-row > .add-form-group {
+    padding-right: 5px;
+    padding-left: 5px;
+}
+
+/* Add Form Column Sizes */
+@media (min-width: 576px) {
+    .add-form-column-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+}
+
+@media (min-width: 768px) {
+    .add-form-column-4 {
+        flex: 0 0 33.333333%;
+        max-width: 33.333333%;
+    }
+    
+    .add-form-column-8 {
+        flex: 0 0 66.666667%;
+        max-width: 66.666667%;
+    }
+}
+
+/* Help Text */
+.add-form-text {
+    display: block;
+    margin-top: 0.25rem;
+    font-size: var(--font-size-sm);
+    color: var(--secondary-color);
+}
+
+/* Required Field Indicator */
+.add-required::after {
+    content: " *";
+    color: var(--danger-color);
+}
+
+/* Validation States */
+.add-form-control.is-valid {
+    border-color: var(--success-color);
+    padding-right: calc(1.5em + 0.75rem);
+}
+
+.add-form-control.is-valid:focus {
+    border-color: var(--success-color);
+    box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+.add-form-control.is-invalid {
+    border-color: var(--danger-color);
+    padding-right: calc(1.5em + 0.75rem);
+}
+
+.add-form-control.is-invalid:focus {
+    border-color: var(--danger-color);
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.add-invalid-feedback {
+    display: block;
+    width: 100%;
+    margin-top: 0.25rem;
+    font-size: var(--font-size-sm);
+    color: var(--danger-color);
+}
+
+.add-valid-feedback {
+    display: block;
+    width: 100%;
+    margin-top: 0.25rem;
+    font-size: var(--font-size-sm);
+    color: var(--success-color);
+}
+
+/* Add Form Progress Steps */
+.add-form-progress {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-xl);
+    position: relative;
+}
+
+.add-form-progress::before {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background-color: var(--light-color);
+    z-index: 0;
+}
+
+.add-progress-step {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30px;
+}
+
+.add-progress-step-number {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: var(--light-color);
+    color: var(--secondary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--spacing-sm);
+    transition: var(--transition);
+}
+
+.add-progress-step.active .add-progress-step-number {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.add-progress-step.completed .add-progress-step-number {
+    background-color: var(--success-color);
+    color: white;
+}
+
+.add-progress-step.completed .add-progress-step-number::after {
+    content: "✓";
+}
+
+.add-progress-step-label {
+    font-size: var(--font-size-sm);
+    color: var(--secondary-color);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.add-progress-step.active .add-progress-step-label,
+.add-progress-step.completed .add-progress-step-label {
+    color: var(--dark-color);
+    font-weight: var(--font-weight-medium);
+}
+
+/* Dependent Fields */
+.add-dependent-field {
+    display: none;
+}
+
+.add-dependent-field.show {
+    display: block;
+    animation: addFadeIn 0.3s ease-in-out;
+}
+
+@keyframes addFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Character Counter */
+.add-char-counter {
+    display: flex;
+    justify-content: flex-end;
+    font-size: var(--font-size-sm);
+    color: var(--secondary-color);
+    margin-top: var(--spacing-xs);
+}
+
+.add-char-counter.warning {
+    color: var(--warning-color);
+}
+
+.add-char-counter.danger {
+    color: var(--danger-color);
+}
+
+/* File Upload */
+.add-file-upload {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    width: 100%;
+}
+
+.add-file-upload input[type="file"] {
+    position: absolute;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.add-file-upload-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-lg);
+    border: 2px dashed var(--border-color);
+    border-radius: var(--border-radius);
+    background-color: var(--light-color);
+    color: var(--secondary-color);
+    transition: var(--transition);
+}
+
+.add-file-upload:hover .add-file-upload-label {
+    border-color: var(--primary-color);
+    background-color: rgba(78, 115, 223, 0.05);
+    color: var(--primary-color);
+}
+
+.add-file-upload-label::before {
+    content: "📁";
+    margin-right: var(--spacing-sm);
+    font-size: var(--font-size-lg);
+}
+
+.add-file-upload-preview {
+    margin-top: var(--spacing-md);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-md);
+}
+
+.add-file-upload-preview-item {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.add-file-upload-preview-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.add-file-upload-preview-remove {
+    position: absolute;
+    top: var(--spacing-xs);
+    right: var(--spacing-xs);
+    background-color: var(--danger-color);
+    color: white;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.add-file-upload-preview-remove::before {
+    content: "×";
+    font-size: 18px;
+    line-height: 1;
+}
+
+.add-file-upload-preview-remove:hover {
+    background-color: #c0392b;
+}
+
+/* Date and Time Pickers */
+.add-datetime-picker {
+    position: relative;
+}
+
+.add-datetime-picker input {
+    padding-right: 2.5rem;
+}
+
+.add-datetime-picker::after {
+    content: "📅";
+    position: absolute;
+    right: var(--spacing-sm);
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--secondary-color);
+    pointer-events: none;
+}
+
+/* Rich Text Editor */
+.add-rich-editor {
+    border: var(--border-width-sm) solid var(--border-color);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+.add-rich-editor-toolbar {
+    background-color: var(--light-color);
+    border-bottom: var(--border-width-sm) solid var(--border-color);
+    padding: var(--spacing-sm);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-xs);
+}
+
+.add-rich-editor-toolbar button {
+    background: none;
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: var(--border-radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--secondary-color);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.add-rich-editor-toolbar button:hover {
+    background-color: var(--border-color);
+    color: var(--dark-color);
+}
+
+.add-rich-editor-toolbar button.active {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Rich editor toolbar button icons using Unicode */
+.add-rich-editor-toolbar button[data-command="bold"]::before {
+    content: "B";
+    font-weight: bold;
+}
+
+.add-rich-editor-toolbar button[data-command="italic"]::before {
+    content: "I";
+    font-style: italic;
+}
+
+.add-rich-editor-toolbar button[data-command="underline"]::before {
+    content: "U";
+    text-decoration: underline;
+}
+
+.add-rich-editor-toolbar button[data-command="insertUnorderedList"]::before {
+    content: "•";
+}
+
+.add-rich-editor-toolbar button[data-command="insertOrderedList"]::before {
+    content: "1.";
+}
+
+.add-rich-editor-toolbar button[data-command="justifyLeft"]::before {
+    content: "◀";
+}
+
+.add-rich-editor-toolbar button[data-command="justifyCenter"]::before {
+    content: "◼";
+}
+
+.add-rich-editor-toolbar button[data-command="justifyRight"]::before {
+    content: "▶";
+}
+
+.add-rich-editor-content {
+    min-height: 200px;
+    padding: var(--spacing-md);
+    outline: none;
+}
+
+/* Tag Input */
+.add-tag-input {
+    display: flex;
+    flex-wrap: wrap;
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: var(--border-width-sm) solid var(--border-color);
+    border-radius: var(--border-radius);
+    background-color: var(--surface-color);
+    cursor: text;
+    min-height: 42px;
+}
+
+.add-tag-input:focus-within {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+}
+
+.add-tag {
+    display: inline-flex;
+    align-items: center;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: var(--border-radius);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    margin-right: var(--spacing-xs);
+    margin-bottom: var(--spacing-xs);
+    font-size: var(--font-size-sm);
+}
+
+.add-tag-remove {
+    margin-left: var(--spacing-xs);
+    cursor: pointer;
+    opacity: 0.7;
+    transition: var(--transition);
+}
+
+.add-tag-remove::before {
+    content: "×";
+}
+
+.add-tag-remove:hover {
+    opacity: 1;
+}
+
+.add-tag-input-input {
+    border: none;
+    outline: none;
+    flex: 1;
+    min-width: 120px;
+    padding: var(--spacing-xs);
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .add-form-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .add-form-actions {
+        flex-direction: column;
+    }
+    
+    .add-form-actions .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .add-form-container {
+        padding: var(--spacing-md);
+    }
+    
+    .add-form-group {
+        margin-bottom: var(--spacing-md);
+    }
+    
+    .add-form-control {
+        padding: 0.5rem 0.75rem;
+        font-size: var(--font-size-sm);
+    }
+    
+    .add-form-actions {
+        margin-top: var(--spacing-lg);
+        padding-top: var(--spacing-md);
+    }
+    
+    .add-form-progress {
+        margin-bottom: var(--spacing-lg);
+    }
+    
+    .add-progress-step-label {
+        font-size: var(--font-size-xs);
+    }
+    
+    .add-file-upload-label {
+        padding: var(--spacing-md);
+    }
+    
+    .add-rich-editor-toolbar {
+        padding: var(--spacing-xs);
+    }
+    
+    .add-rich-editor-toolbar button {
+        width: 28px;
+        height: 28px;
+    }
+}
